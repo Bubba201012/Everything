@@ -1,0 +1,136 @@
+{
+  "mod_elements": [
+    {
+      "name": "GreenSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "green_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/everything/item/GreenSunflowerItem.java",
+          "src/main/resources/assets/everything/models/item/green_sunflower.json"
+        ]
+      }
+    },
+    {
+      "name": "PurpleSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "purple_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/everything/item/PurpleSunflowerItem.java",
+          "src/main/resources/assets/everything/models/item/purple_sunflower.json"
+        ]
+      }
+    },
+    {
+      "name": "RedSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/everything/item/RedSunflowerItem.java",
+          "src/main/resources/assets/everything/models/item/red_sunflower.json"
+        ]
+      }
+    },
+    {
+      "name": "BlueSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/everything/models/item/blue_sunflower.json",
+          "src/main/java/net/mcreator/everything/item/BlueSunflowerItem.java"
+        ]
+      }
+    },
+    {
+      "name": "WhiteSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "white_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/everything/models/item/white_sunflower.json",
+          "src/main/java/net/mcreator/everything/item/WhiteSunflowerItem.java"
+        ]
+      }
+    },
+    {
+      "name": "OrangeSunflower",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orange_sunflower",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/everything/item/OrangeSunflowerItem.java",
+          "src/main/resources/assets/everything/models/item/orange_sunflower.json"
+        ]
+      }
+    },
+    {
+      "name": "GS",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gs",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/everything/recipes/gs.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.everything.green_sunflower": "Green Sunflower",
+      "item.everything.purple_sunflower": "Purple Sunflower",
+      "item.everything.red_sunflower": "Red Sunflower",
+      "item.everything.blue_sunflower": "Blue Sunflower",
+      "item.everything.white_sunflower": "White Sunflower",
+      "item.everything.orange_sunflower": "Orange Sunflower"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/everything/init/EverythingModItems.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/everything/EverythingMod.java",
+      "src/main/resources/META-INF/mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "everything",
+    "modName": "Everything",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.everything"
+  },
+  "mcreatorVersion": 202600114619
+}
